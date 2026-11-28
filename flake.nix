@@ -129,7 +129,9 @@
               })
               dashboards
           );
-          "awesome-prometheus-alerts" = pkgs.callPackage ./packages/awesome-prometheus-alerts { };
+          "awesome-prometheus-alerts" = pkgs.callPackage ./packages/awesome-prometheus-alerts {
+            inherit (pkgs) yq;
+          };
           "prometheus-alerts-all" = pkgs.linkFarm "prometheus-alerts" (
             lib.mapAttrsToList
               (alertName: drv: {
