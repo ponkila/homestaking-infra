@@ -82,6 +82,7 @@ in
         extraOptions = [
           "--network=host"
           "--pull=never"
+          "--stop-timeout=20160"
         ];
         environment = {
           GOLOG_LOG_FMT = "json";
