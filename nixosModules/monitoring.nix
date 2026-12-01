@@ -245,7 +245,7 @@ in
             {
               name = "systemd";
               condition = ''
-                .SYSLOG_FACILITY == "3"
+                .SYSLOG_FACILITY == "3" || exists(._SYSTEMD_UNIT)
               '';
             }
           ];
