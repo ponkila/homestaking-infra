@@ -388,9 +388,7 @@ in
     }];
   };
 
-  services.journald.extraConfig = ''
-    Storage=persistent
-  '';
+  services.journald.settings.Journal.Storage = "persistent";
 
   system.stateVersion = "25.05";
 }

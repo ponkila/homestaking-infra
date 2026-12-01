@@ -562,11 +562,11 @@
         "treefmt-nix": "treefmt-nix_4"
       },
       "locked": {
-        "lastModified": 1794890584,
-        "narHash": "sha256-tnJh6p/FFxYspoHUGXABWJ6eVLTtnc5WYXCFKHZKPkI=",
+        "lastModified": 1796119951,
+        "narHash": "sha256-mXX2Zy5MZITefmRABH/Yz1UyOXxRyPZGEPnz1gypBzk=",
         "owner": "ponkila",
         "repo": "HomestakerOS",
-        "rev": "0438b91c2f4b32470dc25af99f5563e54de48a95",
+        "rev": "cb37cd853518b5e5323fdb46428e20478ad2cec4",
         "type": "github"
       },
       "original": {
@@ -583,11 +583,11 @@
       },
       "locked": {
         "dir": "nixosModules/base",
-        "lastModified": 1792277438,
-        "narHash": "sha256-73VYUK/J2r7lOUwdfXIMcLfnSR9ph+QSavEnmq7u3kE=",
+        "lastModified": 1796120310,
+        "narHash": "sha256-81QQnfPvCI0bHcI4mH9MfymbgvGv1e8TjI8vGiUzoII=",
         "owner": "ponkila",
         "repo": "HomestakerOS",
-        "rev": "f21cdabd1b6b6dae38238119f9f38b9b0496528d",
+        "rev": "c7a1a31876961f74d66530dc25b829e25cfe7990",
         "type": "github"
       },
       "original": {
